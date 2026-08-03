@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vroom/screens/home_screen.dart';
 import 'package:vroom/screens/login_screen.dart';
 import 'package:vroom/screens/signup_screen.dart';
 
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const LoginScreen(),
+      home: HomeScreen(),
       theme: ThemeData(fontFamily: 'Manrope'),
     );
   }
